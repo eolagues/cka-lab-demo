@@ -947,12 +947,16 @@
 <li>Wait until it says <strong>Connected</strong>.</li>
 </ol>
 <h2 id="step-4-open-the-lab">Step 4 - Open the lab<a class="headerlink" href="#step-4-open-the-lab" title="Permanent link">¶</a></h2>
-<p>Copy this address and paste it in the browser:</p>
+<p>Copy <strong>one</strong> of these addresses and paste it in the browser. Both open the same lab.</p>
+<p><strong>HTTPS</strong> (the browser shows a certificate warning the first time, see Step 5):</p>
 <div class="highlight"><pre><span></span><code>https://198.18.130.10
 </code></pre></div>
-<p>This opens the simulator. It is the only address you need: everything else opens with the buttons and links inside the lab.</p>
+<p><strong>HTTP</strong> (no warning):</p>
+<div class="highlight"><pre><span></span><code>http://198.18.130.10
+</code></pre></div>
+<p>This opens the simulator. You do not need any other address: everything else opens with the buttons and links inside the lab.</p>
 <h2 id="step-5-accept-the-certificate-only-when-you-connect-with-https">Step 5 - Accept the certificate (only when you connect with HTTPS)<a class="headerlink" href="#step-5-accept-the-certificate-only-when-you-connect-with-https" title="Permanent link">¶</a></h2>
-<p>This step is only needed when the address starts with <code>https://</code>. The first time, the browser says that the connection is not private. This is expected: the lab uses a self-signed certificate because the address is internal.</p>
+<p>This step is only needed when the address starts with <code>https://</code>. If you use <code>http://</code>, skip it. The first time, the browser says that the connection is not private. This is expected: the lab uses a self-signed certificate because the address is internal.</p>
 <p>Click <strong>Advanced</strong>, and then <strong>Proceed to 198.18.130.10</strong>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/certificate.png" data-desc-position="bottom"><img src="images/certificate.png" alt="Certificate warning" width="480"></a></p>
 

@@ -807,8 +807,12 @@
 <ol>
 <li>Start the dCloud session and connect with <strong>Cisco Secure Client</strong>. See <a href="#01-access">Access the lab</a>.</li>
 <li>
-<p>Open the simulator:</p>
+<p>Open the simulator with <strong>one</strong> of these addresses. Both open the same lab.</p>
+<p>HTTPS (the browser shows a certificate warning the first time):</p>
 <div class="highlight" id="index-__highlight_1"><pre><span></span><code>https://198.18.130.10
+</code></pre></div>
+<p>HTTP (no warning):</p>
+<div class="highlight" id="index-__highlight_2"><pre><span></span><code>http://198.18.130.10
 </code></pre></div>
 </li>
 <li>
@@ -817,7 +821,7 @@
 <li>Click <strong>Answer sheet</strong>, at the top of the simulator, to check your work.</li>
 </ol>
 <blockquote>
-<p><strong>Note:</strong> this address only works while the dCloud session is running <strong>and</strong> the VPN is connected.</p>
+<p><strong>Note:</strong> these addresses only work while the dCloud session is running <strong>and</strong> the VPN is connected.</p>
 </blockquote>
 <h2 id="index-what-is-in-this-guide">What is in this guide<a class="headerlink" href="#index-what-is-in-this-guide" title="Permanent link">¶</a></h2>
 <table>
@@ -920,12 +924,16 @@
 <li>Wait until it says <strong>Connected</strong>.</li>
 </ol>
 <h2 aria-level="3" id="01-access-step-4-open-the-lab">Step 4 - Open the lab<a class="headerlink" href="#01-access-step-4-open-the-lab" title="Permanent link">¶</a></h2>
-<p>Copy this address and paste it in the browser:</p>
+<p>Copy <strong>one</strong> of these addresses and paste it in the browser. Both open the same lab.</p>
+<p><strong>HTTPS</strong> (the browser shows a certificate warning the first time, see Step 5):</p>
 <div class="highlight" id="01-access-__highlight_1"><pre><span></span><code>https://198.18.130.10
 </code></pre></div>
-<p>This opens the simulator. It is the only address you need: everything else opens with the buttons and links inside the lab.</p>
+<p><strong>HTTP</strong> (no warning):</p>
+<div class="highlight" id="01-access-__highlight_2"><pre><span></span><code>http://198.18.130.10
+</code></pre></div>
+<p>This opens the simulator. You do not need any other address: everything else opens with the buttons and links inside the lab.</p>
 <h2 aria-level="3" id="01-access-step-5-accept-the-certificate-only-when-you-connect-with-https">Step 5 - Accept the certificate (only when you connect with HTTPS)<a class="headerlink" href="#01-access-step-5-accept-the-certificate-only-when-you-connect-with-https" title="Permanent link">¶</a></h2>
-<p>This step is only needed when the address starts with <code>https://</code>. The first time, the browser says that the connection is not private. This is expected: the lab uses a self-signed certificate because the address is internal.</p>
+<p>This step is only needed when the address starts with <code>https://</code>. If you use <code>http://</code>, skip it. The first time, the browser says that the connection is not private. This is expected: the lab uses a self-signed certificate because the address is internal.</p>
 <p>Click <strong>Advanced</strong>, and then <strong>Proceed to 198.18.130.10</strong>.</p>
 <p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/certificate.png" data-desc-position="bottom"><img src="images/certificate.png" alt="Certificate warning" width="480"></a></p></body></html></section><section class="print-page" id="02-simulator" heading-number="2.2"><html><head></head><body><h1 aria-level="2" id="02-simulator-2-the-simulator">2. The simulator<a class="headerlink" href="#02-simulator-2-the-simulator" title="Permanent link">¶</a></h1>
 <p>This is the main screen, and it works like the real exam: <strong>the question is on the left and the terminal is on the right</strong>.</p>
