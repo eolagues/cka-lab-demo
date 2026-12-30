@@ -14,6 +14,10 @@ The lab lives inside a dCloud session. You need two things before you open it: *
 2. Find **Kubernetes CKA - Demo** and wait until it is active.
 3. Click **View** to open the session.
 
+The diagram shows only **Lab Access Web**. The other servers are hidden, but they are running. See [Topology](09-topology.md).
+
+The documentation link of the session opens this guide.
+
 > **Note:** after the session starts, give the servers a few minutes to boot.
 
 ## Step 2 - Get the VPN details
