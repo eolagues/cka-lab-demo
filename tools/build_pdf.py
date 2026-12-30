@@ -9,7 +9,7 @@ srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(H, dir
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 with sync_playwright() as p:
     b = p.chromium.launch(channel="chrome"); g = b.new_page(color_scheme="light")
-    g.goto(f"http://127.0.0.1:{srv.server_port}/print_page/", wait_until="networkidle")
+    g.goto(f"http://127.0.0.1:{srv.server_port}/print_page.html", wait_until="networkidle")
     g.evaluate("()=>Promise.all([...document.images].map(i=>{i.loading='eager';return i.decode().catch(()=>0)}))")
     g.pdf(path="docs/cka-lab-demo.pdf", format="A4", print_background=True, outline=True, tagged=True, margin={"top": "16mm", "bottom": "16mm", "left": "14mm", "right": "14mm"})
     b.close()

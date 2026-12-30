@@ -4,6 +4,7 @@ site_author: Eduardo Olague
 site_url: https://eolagues.github.io/cka-lab-demo/
 repo_url: https://github.com/eolagues/cka-lab-demo
 repo_name: cka-lab-demo
+use_directory_urls: false      # so <img> paths work here and on GitHub
 theme:
   name: material
   icon:
@@ -51,12 +52,12 @@ nav:
   - Home: index.md
   - Lab guide:
       - 1. Access the lab: 01-access.md
-      - 2. Check the lab is ready: 02-health.md
-      - 3. The simulator: 03-simulator.md
-      - 4. Work on a question: 04-question.md
-      - 5. The right side tabs: 05-tabs.md
-      - 6. Check your answers: 06-check.md
-      - 7. Reset a question: 07-reset.md
-  - Questions: 08-questions.md
-  - Topology: 09-topology.md
-  - Troubleshooting: 10-troubleshooting.md
+      - 2. The simulator: 02-simulator.md
+      - 3. Work on a question: 03-question.md
+      - 4. The right side tabs: 04-tabs.md
+      - 5. Check your answers: 05-check.md
+      - 6. Reset a question: 06-reset.md
+  - Topology: 07-topology.md
+  - Troubleshooting:
+      - Check the lab is ready: 08-health.md
+      - Common problems: 09-troubleshooting.md

@@ -14,7 +14,7 @@ The lab lives inside a dCloud session. You need two things before you open it: *
 2. Find **Kubernetes CKA - Demo** and wait until it is active.
 3. Click **View** to open the session.
 
-The diagram shows only **Lab Access Web**. The other servers are hidden, but they are running. See [Topology](09-topology.md).
+The diagram shows only **Lab Access Web**. The other servers are hidden, but they are running. See [Topology](07-topology.md).
 
 The documentation link of the session opens this guide.
 
@@ -41,36 +41,18 @@ In the session view, open the panel on the left and expand **Cisco Secure Client
 
 ## Step 4 - Open the lab
 
-Copy the address you need and paste it in the browser.
-
-**Simulator** - the exam screen:
+Copy this address and paste it in the browser:
 
 ```text
 https://198.18.130.10
 ```
 
-**Answer sheet** - your progress, the checks and the resets:
+This opens the simulator. It is the only address you need: everything else opens with the buttons and links inside the lab.
 
-```text
-https://198.18.130.10/hoja.html
-```
+## Step 5 - Accept the certificate (only when you connect with HTTPS)
 
-**Environment Nodes Health** - the state of the servers:
-
-```text
-https://198.18.130.10/estado.html
-```
-
-**Without HTTPS**, if your browser blocks the certificate:
-
-```text
-http://198.18.130.10
-```
-
-## Step 5 - Accept the certificate
-
-The first time, the browser says that the connection is not private. This is expected: the lab uses a self-signed certificate because the address is internal.
+This step is only needed when the address starts with `https://`. The first time, the browser says that the connection is not private. This is expected: the lab uses a self-signed certificate because the address is internal.
 
 Click **Advanced**, and then **Proceed to 198.18.130.10**.
 
-![Certificate warning](images/certificate.png)
+<img src="images/certificate.png" alt="Certificate warning" width="480">

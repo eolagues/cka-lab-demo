@@ -1,6 +1,6 @@
-# 4. Work on a question
+# 3. Work on a question
 
-![Left side of the simulator](images/question-panel.png)
+<img src="images/question-panel.png" alt="Left side of the simulator" width="360">
 
 | # | Part | What it does |
 |---|---|---|
@@ -48,6 +48,6 @@ If you used `sudo -i`, run `exit` twice. The prompt must say `cisco@node-1` befo
 
 If you want to leave a question for later, click **⚑ Flag**, next to the title or at the top. The button turns orange and the question shows a ⚑ in the menu. Click it again to remove the flag.
 
-![Flagged question](images/flag.png)
+<img src="images/flag.png" alt="Flagged question" width="700">
 
 The flag is only a reminder: it does not change the result of the question.

@@ -1,16 +1,17 @@
-# 2. Check the lab is ready
+# Check the lab is ready
 
-Before you start, open the health page:
+If something does not work, or if you want to confirm that everything is up before you start, use the **Environment Nodes Health** page.
 
-```text
-https://198.18.130.10/estado.html
-```
+## How to open it
 
-You can also get there from the answer sheet, with the **Environment Nodes Health** link.
+1. In the simulator, click the **Answer sheet** button at the top.
+2. In the answer sheet, click the **Environment Nodes Health** link, below the title.
+
+<img src="images/health-link.png" alt="Environment Nodes Health link" width="560">
 
 The page runs the checks when it opens and takes a few seconds. **Check now** runs them again.
 
-![Environment Nodes Health](images/health.png)
+<img src="images/health.png" alt="Environment Nodes Health" width="520">
 
 ## What you see
 

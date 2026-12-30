@@ -4,7 +4,7 @@ A hands-on lab on Cisco dCloud that looks and works like the **CKA (Certified Ku
 
 This demo has **5 questions**, and each one runs on its own Kubernetes cluster. Everything happens in the browser.
 
-![The simulator](images/terminal.png)
+<img src="images/terminal.png" alt="The simulator" width="620">
 
 ## Quick start
 
@@ -15,33 +15,23 @@ This demo has **5 questions**, and each one runs on its own Kubernetes cluster. 
     https://198.18.130.10
     ```
 
-3. Open the health page and confirm that everything is green:
+3. Press ▶ next to the clock and solve the questions.
+4. Click **Answer sheet**, at the top of the simulator, to check your work.
 
-    ```text
-    https://198.18.130.10/estado.html
-    ```
-
-4. Press ▶ next to the clock, solve the questions, and check them in the answer sheet:
-
-    ```text
-    https://198.18.130.10/hoja.html
-    ```
-
-> **Note:** these addresses only work while the dCloud session is running **and** the VPN is connected.
+> **Note:** this address only works while the dCloud session is running **and** the VPN is connected.
 
 ## What is in this guide
 
 | Section | What you will find |
 |---|---|
-| [1. Access the lab](01-access.md) | dCloud session, VPN, URLs and the certificate warning |
-| [2. Check the lab is ready](02-health.md) | The health page of the servers and clusters |
-| [3. The simulator](03-simulator.md) | Every part of the exam screen |
-| [4. Work on a question](04-question.md) | Connect to the server, flag, move between questions |
-| [5. The right side tabs](05-tabs.md) | Terminal, Docs, Solution and Notes |
-| [6. Check your answers](06-check.md) | One question or all of them |
-| [7. Reset a question](07-reset.md) | Start a question again |
-| [Questions](08-questions.md) | The 5 questions and their servers |
-| [Topology](09-topology.md) | Servers, IPs and users |
-| [Troubleshooting](10-troubleshooting.md) | What to do if something does not work |
+| [1. Access the lab](01-access.md) | dCloud session, VPN and how to open the lab |
+| [2. The simulator](02-simulator.md) | Every part of the exam screen |
+| [3. Work on a question](03-question.md) | Connect to the server, flag, move between questions |
+| [4. The right side tabs](04-tabs.md) | Terminal, Docs, Solution and Notes |
+| [5. Check your answers](05-check.md) | One question or all of them |
+| [6. Reset a question](06-reset.md) | Start a question again |
+| [Topology](07-topology.md) | What you see in dCloud, servers and users |
+| [Check the lab is ready](08-health.md) | The health page of the servers and clusters |
+| [Troubleshooting](09-troubleshooting.md) | What to do if something does not work |
 
 Do you prefer a document? [Download this guide as a PDF](cka-lab-demo.pdf).
