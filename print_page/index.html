@@ -1,0 +1,1550 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="How to access and use the CKA practice lab on Cisco dCloud">
+      
+      
+        <meta name="author" content="Eduardo Olague">
+      
+      
+        <link rel="canonical" href="https://eolagues.github.io/cka-lab-demo/print_page/">
+      
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../images/favicon.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
+    
+    
+      
+        <title>Print version - CKA Practice Lab - Demo</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../css/print-site.css">
+    
+      <link rel="stylesheet" href="../css/print-site-material.css">
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#index" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="CKA Practice Lab - Demo" class="md-header__button md-logo" aria-label="CKA Practice Lab - Demo" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.95 13.5h-.23c-.18.11-.26.32-.18.5l.86 2.11c.83-.53 1.46-1.32 1.79-2.25l-2.23-.36zm-3.45.29a.415.415 0 0 0-.38-.29h-.08l-2.22.37c.33.92.96 1.7 1.79 2.23l.85-2.07V14c.04-.05.04-.14.04-.21m1.83.81a.38.38 0 0 0-.51-.15c-.07.05-.12.08-.15.15h-.01l-1.09 1.97c.78.26 1.62.31 2.43.12.14-.03.29-.07.43-.12l-1.09-1.97zm3.45-4.57L14.1 11.5l.01.03a.37.37 0 0 0-.04.53q.075.09.18.12l.01.01 2.17.62c.07-.97-.14-1.95-.65-2.78m-3.11.16c.01.21.18.37.39.36.08 0 .15-.02.21-.05h.01l1.83-1.31a4.45 4.45 0 0 0-2.57-1.24zm-1.94.31c.17.11.4.08.52-.09.05-.06.07-.13.08-.21h.01l.12-2.25c-.15.02-.3.05-.46.08-.8.18-1.54.58-2.12 1.16l1.84 1.31zm-.99 1.69c.2-.05.32-.26.26-.46 0-.08-.05-.14-.11-.19v-.01L8.21 10c-.52.86-.74 1.84-.63 2.82l2.16-.62zm1.64.66.62.3.62-.3.15-.67-.43-.53h-.69l-.43.53zm10.89 1.32L20.5 6.5c-.09-.42-.37-.76-.74-.94l-7.17-3.43c-.37-.17-.81-.17-1.19 0L4.24 5.56c-.37.18-.65.52-.74.94l-1.77 7.67c-.05.2-.05.4 0 .59.01.06.03.12.05.18.03.09.08.19.13.27.03.04.05.08.09.11l4.95 6.18c.02 0 .05.04.05.06.1.09.19.16.28.22.12.08.26.14.4.17.11.05.23.05.32.05h8.12c.07 0 .14-.03.2-.05.05-.01.1-.03.14-.04.04-.02.07-.03.11-.05.05-.02.1-.05.15-.08.12-.08.23-.18.33-.28l.15-.2 4.8-5.98c.1-.12.17-.25.22-.38.02-.06.04-.12.05-.18.05-.19.05-.4 0-.59m-7.43 2.99c.02.06.04.12.07.17-.04.08-.06.17-.03.26.12.24.23.46.38.68.08.11.16.23.24.34 0 .03.03.08.04.12.12.2.06.46-.15.59s-.47.05-.59-.15c-.01-.03-.02-.05-.03-.08-.02-.03-.04-.09-.06-.09-.05-.15-.09-.28-.12-.41-.09-.25-.17-.49-.3-.72a.38.38 0 0 0-.21-.14l-.08-.16c-1.29.48-2.7.48-3.97-.01l-.1.18c-.07.01-.14.04-.19.09-.14.24-.24.49-.33.77-.03.13-.07.26-.12.4-.02 0-.04.07-.06.1a.43.43 0 0 1-.81-.29c.01-.03.03-.05.04-.08.04-.03.04-.08.04-.11.09-.12.16-.23.24-.35.16-.21.29-.45.39-.69a.54.54 0 0 0-.03-.25l.07-.18a5.6 5.6 0 0 1-2.47-3.09l-.2.03a.4.4 0 0 0-.23-.09c-.27.05-.51.13-.77.22-.11.06-.24.11-.37.15-.03.01-.07.02-.13.03a.44.44 0 0 1-.54-.27c-.07-.23.04-.47.28-.55.02 0 .05-.01.08-.01v-.01h.01l.11-.02c.14-.04.28-.04.41-.04.26 0 .52-.06.77-.12.08-.05.14-.11.19-.19l.19-.05c-.21-1.36.1-2.73.86-3.87l-.14-.12c0-.09-.03-.18-.08-.25-.2-.17-.41-.32-.64-.45q-.18-.09-.36-.21c-.02-.02-.06-.05-.08-.07l-.01-.01c-.2-.16-.25-.42-.11-.63.09-.1.21-.15.35-.15q.165.015.3.12l.09.07c.1.09.19.2.28.3.18.19.37.37.58.52.08.04.17.05.26.03l.15.11c.75-.8 1.73-1.36 2.8-1.6.25-.06.52-.1.78-.12l.01-.18a.45.45 0 0 0 .14-.23c.01-.26-.01-.52-.05-.77-.03-.13-.05-.27-.06-.41V5.1c-.02-.24.15-.45.39-.48s.44.15.47.38v.22c-.01.14-.03.28-.06.41-.04.25-.06.51-.05.77.02.1.07.17.14.22l.01.19c1.36.12 2.62.73 3.56 1.72l.16-.12c.09.02.18.01.26-.03.21-.15.41-.33.58-.52.09-.1.18-.2.28-.3.03-.02.07-.06.1-.06.17-.18.44-.18.59 0 .19.16.18.43 0 .6 0 .02-.03.04-.06.06a2.495 2.495 0 0 1-.44.28c-.23.13-.45.28-.64.45-.06.07-.09.15-.08.24l-.16.14a5.44 5.44 0 0 1 .88 3.86l.19.05c.04.08.11.14.19.18.25.07.51.11.77.14h.41c.03.03.08.04.12.05.24.03.4.25.37.49-.05.23-.24.4-.48.37-.03-.01-.07-.01-.07-.02v-.01c-.06 0-.1-.01-.14-.02q-.195-.06-.36-.15c-.26-.1-.5-.17-.77-.21-.09 0-.17 0-.23.08-.07-.01-.13-.02-.19-.03-.41 1.31-1.31 2.41-2.47 3.11"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            CKA Practice Lab - Demo
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Print version
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/eolagues/cka-lab-demo" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    cka-lab-demo
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../01-access/" class="md-tabs__link">
+          
+  
+  
+  Lab guide
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../08-questions/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Questions
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../09-topology/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Topology
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../10-troubleshooting/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Troubleshooting
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+  
+
+<nav class="md-nav md-nav--primary md-nav--lifted md-nav--integrated" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="CKA Practice Lab - Demo" class="md-nav__button md-logo" aria-label="CKA Practice Lab - Demo" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13.95 13.5h-.23c-.18.11-.26.32-.18.5l.86 2.11c.83-.53 1.46-1.32 1.79-2.25l-2.23-.36zm-3.45.29a.415.415 0 0 0-.38-.29h-.08l-2.22.37c.33.92.96 1.7 1.79 2.23l.85-2.07V14c.04-.05.04-.14.04-.21m1.83.81a.38.38 0 0 0-.51-.15c-.07.05-.12.08-.15.15h-.01l-1.09 1.97c.78.26 1.62.31 2.43.12.14-.03.29-.07.43-.12l-1.09-1.97zm3.45-4.57L14.1 11.5l.01.03a.37.37 0 0 0-.04.53q.075.09.18.12l.01.01 2.17.62c.07-.97-.14-1.95-.65-2.78m-3.11.16c.01.21.18.37.39.36.08 0 .15-.02.21-.05h.01l1.83-1.31a4.45 4.45 0 0 0-2.57-1.24zm-1.94.31c.17.11.4.08.52-.09.05-.06.07-.13.08-.21h.01l.12-2.25c-.15.02-.3.05-.46.08-.8.18-1.54.58-2.12 1.16l1.84 1.31zm-.99 1.69c.2-.05.32-.26.26-.46 0-.08-.05-.14-.11-.19v-.01L8.21 10c-.52.86-.74 1.84-.63 2.82l2.16-.62zm1.64.66.62.3.62-.3.15-.67-.43-.53h-.69l-.43.53zm10.89 1.32L20.5 6.5c-.09-.42-.37-.76-.74-.94l-7.17-3.43c-.37-.17-.81-.17-1.19 0L4.24 5.56c-.37.18-.65.52-.74.94l-1.77 7.67c-.05.2-.05.4 0 .59.01.06.03.12.05.18.03.09.08.19.13.27.03.04.05.08.09.11l4.95 6.18c.02 0 .05.04.05.06.1.09.19.16.28.22.12.08.26.14.4.17.11.05.23.05.32.05h8.12c.07 0 .14-.03.2-.05.05-.01.1-.03.14-.04.04-.02.07-.03.11-.05.05-.02.1-.05.15-.08.12-.08.23-.18.33-.28l.15-.2 4.8-5.98c.1-.12.17-.25.22-.38.02-.06.04-.12.05-.18.05-.19.05-.4 0-.59m-7.43 2.99c.02.06.04.12.07.17-.04.08-.06.17-.03.26.12.24.23.46.38.68.08.11.16.23.24.34 0 .03.03.08.04.12.12.2.06.46-.15.59s-.47.05-.59-.15c-.01-.03-.02-.05-.03-.08-.02-.03-.04-.09-.06-.09-.05-.15-.09-.28-.12-.41-.09-.25-.17-.49-.3-.72a.38.38 0 0 0-.21-.14l-.08-.16c-1.29.48-2.7.48-3.97-.01l-.1.18c-.07.01-.14.04-.19.09-.14.24-.24.49-.33.77-.03.13-.07.26-.12.4-.02 0-.04.07-.06.1a.43.43 0 0 1-.81-.29c.01-.03.03-.05.04-.08.04-.03.04-.08.04-.11.09-.12.16-.23.24-.35.16-.21.29-.45.39-.69a.54.54 0 0 0-.03-.25l.07-.18a5.6 5.6 0 0 1-2.47-3.09l-.2.03a.4.4 0 0 0-.23-.09c-.27.05-.51.13-.77.22-.11.06-.24.11-.37.15-.03.01-.07.02-.13.03a.44.44 0 0 1-.54-.27c-.07-.23.04-.47.28-.55.02 0 .05-.01.08-.01v-.01h.01l.11-.02c.14-.04.28-.04.41-.04.26 0 .52-.06.77-.12.08-.05.14-.11.19-.19l.19-.05c-.21-1.36.1-2.73.86-3.87l-.14-.12c0-.09-.03-.18-.08-.25-.2-.17-.41-.32-.64-.45q-.18-.09-.36-.21c-.02-.02-.06-.05-.08-.07l-.01-.01c-.2-.16-.25-.42-.11-.63.09-.1.21-.15.35-.15q.165.015.3.12l.09.07c.1.09.19.2.28.3.18.19.37.37.58.52.08.04.17.05.26.03l.15.11c.75-.8 1.73-1.36 2.8-1.6.25-.06.52-.1.78-.12l.01-.18a.45.45 0 0 0 .14-.23c.01-.26-.01-.52-.05-.77-.03-.13-.05-.27-.06-.41V5.1c-.02-.24.15-.45.39-.48s.44.15.47.38v.22c-.01.14-.03.28-.06.41-.04.25-.06.51-.05.77.02.1.07.17.14.22l.01.19c1.36.12 2.62.73 3.56 1.72l.16-.12c.09.02.18.01.26-.03.21-.15.41-.33.58-.52.09-.1.18-.2.28-.3.03-.02.07-.06.1-.06.17-.18.44-.18.59 0 .19.16.18.43 0 .6 0 .02-.03.04-.06.06a2.495 2.495 0 0 1-.44.28c-.23.13-.45.28-.64.45-.06.07-.09.15-.08.24l-.16.14a5.44 5.44 0 0 1 .88 3.86l.19.05c.04.08.11.14.19.18.25.07.51.11.77.14h.41c.03.03.08.04.12.05.24.03.4.25.37.49-.05.23-.24.4-.48.37-.03-.01-.07-.01-.07-.02v-.01c-.06 0-.1-.01-.14-.02q-.195-.06-.36-.15c-.26-.1-.5-.17-.77-.21-.09 0-.17 0-.23.08-.07-.01-.13-.02-.19-.03-.41 1.31-1.31 2.41-2.47 3.11"/></svg>
+
+    </a>
+    CKA Practice Lab - Demo
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/eolagues/cka-lab-demo" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+  </div>
+  <div class="md-source__repository">
+    cka-lab-demo
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Lab guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Lab guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-access/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Access the lab
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../02-health/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Check the lab is ready
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-simulator/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. The simulator
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-question/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Work on a question
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-tabs/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. The right side tabs
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../06-check/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    6. Check your answers
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../07-reset/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    7. Reset a question
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../08-questions/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Questions
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../09-topology/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Topology
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../10-troubleshooting/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Troubleshooting
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<div id="print-site-page" class="print-site-enumerate-figures"><section id="print-site-cover-page">
+<div>
+
+    
+        <h1>CKA Practice Lab - Demo</h1>
+    
+
+</div>
+
+
+<table>
+
+    
+    <tr>
+        <td>Description</td>
+        <td>How to access and use the CKA practice lab on Cisco dCloud</td>
+    </tr>
+    
+
+    
+    <tr>
+        <td>Author(s)</td>
+        <td>Eduardo Olague</td>
+    </tr>
+    
+
+    
+    <tr>
+        <td>Repository</td>
+        <td><a href="https://github.com/eolagues/cka-lab-demo">https://github.com/eolagues/cka-lab-demo</a></td>
+    </tr>
+    
+
+    
+
+</table>
+
+
+
+
+</section><section class="print-page"><div id="print-page-toc"><nav role="navigation" class="print-page-toc-nav"><h1 class="print-page-toc-title">Table of Contents</h1><ul><li><a href="#index">Home</a></li><li><a href="#section-2">Lab guide</a><ul><li><a href="#01-access">1. Access the lab</a></li><li><a href="#02-health">2. Check the lab is ready</a></li><li><a href="#03-simulator">3. The simulator</a></li><li><a href="#04-question">4. Work on a question</a></li><li><a href="#05-tabs">5. The right side tabs</a></li><li><a href="#06-check">6. Check your answers</a></li><li><a href="#07-reset">7. Reset a question</a></li></ul></li><li><a href="#08-questions">Questions</a></li><li><a href="#09-topology">Topology</a></li><li><a href="#10-troubleshooting">Troubleshooting</a></li></ul></nav></div></section><section class="print-page" id="index" heading-number="1"><html><head></head><body><h1 id="index-cka-practice-lab-demo">CKA Practice Lab - Demo<a class="headerlink" href="#index-cka-practice-lab-demo" title="Permanent link">¶</a></h1>
+<p>A hands-on lab on Cisco dCloud that looks and works like the <strong>CKA (Certified Kubernetes Administrator)</strong> exam: the question on the left, a real terminal on the right, and an automatic check of your work.</p>
+<p>This demo has <strong>5 questions</strong>, and each one runs on its own Kubernetes cluster. Everything happens in the browser.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/terminal.png" data-desc-position="bottom"><img alt="The simulator" src="../images/terminal.png"></a></p>
+<h2 id="index-quick-start">Quick start<a class="headerlink" href="#index-quick-start" title="Permanent link">¶</a></h2>
+<ol>
+<li>Start the dCloud session and connect with <strong>Cisco Secure Client</strong>. See <a href="#01-access">Access the lab</a>.</li>
+<li>
+<p>Open the simulator:</p>
+<div class="highlight" id="index-__highlight_1"><pre><span></span><code>https://198.18.130.10
+</code></pre></div>
+</li>
+<li>
+<p>Open the health page and confirm that everything is green:</p>
+<div class="highlight" id="index-__highlight_2"><pre><span></span><code>https://198.18.130.10/estado.html
+</code></pre></div>
+</li>
+<li>
+<p>Press ▶ next to the clock, solve the questions, and check them in the answer sheet:</p>
+<div class="highlight" id="index-__highlight_3"><pre><span></span><code>https://198.18.130.10/hoja.html
+</code></pre></div>
+</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> these addresses only work while the dCloud session is running <strong>and</strong> the VPN is connected.</p>
+</blockquote>
+<h2 id="index-what-is-in-this-guide">What is in this guide<a class="headerlink" href="#index-what-is-in-this-guide" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What you will find</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#01-access">1. Access the lab</a></td>
+<td>dCloud session, VPN, URLs and the certificate warning</td>
+</tr>
+<tr>
+<td><a href="#02-health">2. Check the lab is ready</a></td>
+<td>The health page of the servers and clusters</td>
+</tr>
+<tr>
+<td><a href="#03-simulator">3. The simulator</a></td>
+<td>Every part of the exam screen</td>
+</tr>
+<tr>
+<td><a href="#04-question">4. Work on a question</a></td>
+<td>Connect to the server, flag, move between questions</td>
+</tr>
+<tr>
+<td><a href="#05-tabs">5. The right side tabs</a></td>
+<td>Terminal, Docs, Solution and Notes</td>
+</tr>
+<tr>
+<td><a href="#06-check">6. Check your answers</a></td>
+<td>One question or all of them</td>
+</tr>
+<tr>
+<td><a href="#07-reset">7. Reset a question</a></td>
+<td>Start a question again</td>
+</tr>
+<tr>
+<td><a href="#08-questions">Questions</a></td>
+<td>The 5 questions and their servers</td>
+</tr>
+<tr>
+<td><a href="#09-topology">Topology</a></td>
+<td>Servers, IPs and users</td>
+</tr>
+<tr>
+<td><a href="#10-troubleshooting">Troubleshooting</a></td>
+<td>What to do if something does not work</td>
+</tr>
+</tbody>
+</table>
+<p>Do you prefer a document? <a href="../cka-lab-demo.pdf">Download this guide as a PDF</a>.</p></body></html></section><section class='print-page md-section' id='section-2' heading-number='2'><h1>Lab guide<a class='headerlink' href='#section-2' title='Permanent link'></a></h1><section class="print-page" id="01-access" heading-number="2.1"><html><head></head><body><h1 aria-level="2" id="01-access-1-access-the-lab">1. Access the lab<a class="headerlink" href="#01-access-1-access-the-lab" title="Permanent link">¶</a></h1>
+<p>The lab lives inside a dCloud session. You need two things before you open it: <strong>the session running</strong> and <strong>the VPN connected</strong>.</p>
+<h2 aria-level="3" id="01-access-what-you-need">What you need<a class="headerlink" href="#01-access-what-you-need" title="Permanent link">¶</a></h2>
+<ul>
+<li>Access to the dCloud session <strong>Kubernetes CKA - Demo</strong>.</li>
+<li><strong>Cisco Secure Client</strong> (AnyConnect) installed on your computer.</li>
+<li>A browser: Chrome, Edge, Firefox or Safari.</li>
+</ul>
+<h2 aria-level="3" id="01-access-step-1-start-the-dcloud-session">Step 1 - Start the dCloud session<a class="headerlink" href="#01-access-step-1-start-the-dcloud-session" title="Permanent link">¶</a></h2>
+<ol>
+<li>Sign in to dCloud and open <strong>Sessions</strong>.</li>
+<li>Find <strong>Kubernetes CKA - Demo</strong> and wait until it is active.</li>
+<li>Click <strong>View</strong> to open the session.</li>
+</ol>
+<blockquote>
+<p><strong>Note:</strong> after the session starts, give the servers a few minutes to boot.</p>
+</blockquote>
+<h2 aria-level="3" id="01-access-step-2-get-the-vpn-details">Step 2 - Get the VPN details<a class="headerlink" href="#01-access-step-2-get-the-vpn-details" title="Permanent link">¶</a></h2>
+<p>In the session view, open the panel on the left and expand <strong>Cisco Secure Client Credentials</strong>. It shows three values:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>VPN</strong></td>
+<td>The address to type in Cisco Secure Client</td>
+</tr>
+<tr>
+<td><strong>User</strong></td>
+<td>The user of this session</td>
+</tr>
+<tr>
+<td><strong>Password</strong></td>
+<td>The password of this session</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Important:</strong> these details are different in every session. Do not share them or publish them.</p>
+</blockquote>
+<h2 aria-level="3" id="01-access-step-3-connect-the-vpn">Step 3 - Connect the VPN<a class="headerlink" href="#01-access-step-3-connect-the-vpn" title="Permanent link">¶</a></h2>
+<ol>
+<li>Open <strong>Cisco Secure Client</strong>.</li>
+<li>Paste the <strong>VPN</strong> address and click <strong>Connect</strong>.</li>
+<li>Enter the <strong>User</strong> and <strong>Password</strong> of the session.</li>
+<li>Wait until it says <strong>Connected</strong>.</li>
+</ol>
+<h2 aria-level="3" id="01-access-step-4-open-the-lab">Step 4 - Open the lab<a class="headerlink" href="#01-access-step-4-open-the-lab" title="Permanent link">¶</a></h2>
+<p>Copy the address you need and paste it in the browser.</p>
+<p><strong>Simulator</strong> - the exam screen:</p>
+<div class="highlight" id="01-access-__highlight_1"><pre><span></span><code>https://198.18.130.10
+</code></pre></div>
+<p><strong>Answer sheet</strong> - your progress, the checks and the resets:</p>
+<div class="highlight" id="01-access-__highlight_2"><pre><span></span><code>https://198.18.130.10/hoja.html
+</code></pre></div>
+<p><strong>Environment Nodes Health</strong> - the state of the servers:</p>
+<div class="highlight" id="01-access-__highlight_3"><pre><span></span><code>https://198.18.130.10/estado.html
+</code></pre></div>
+<p><strong>Without HTTPS</strong>, if your browser blocks the certificate:</p>
+<div class="highlight" id="01-access-__highlight_4"><pre><span></span><code>http://198.18.130.10
+</code></pre></div>
+<h2 aria-level="3" id="01-access-step-5-accept-the-certificate">Step 5 - Accept the certificate<a class="headerlink" href="#01-access-step-5-accept-the-certificate" title="Permanent link">¶</a></h2>
+<p>The first time, the browser says that the connection is not private. This is expected: the lab uses a self-signed certificate because the address is internal.</p>
+<p>Click <strong>Advanced</strong>, and then <strong>Proceed to 198.18.130.10</strong>.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/certificate.png" data-desc-position="bottom"><img alt="Certificate warning" src="../images/certificate.png"></a></p></body></html></section><section class="print-page" id="02-health" heading-number="2.2"><html><head></head><body><h1 aria-level="2" id="02-health-2-check-the-lab-is-ready">2. Check the lab is ready<a class="headerlink" href="#02-health-2-check-the-lab-is-ready" title="Permanent link">¶</a></h1>
+<p>Before you start, open the health page:</p>
+<div class="highlight" id="02-health-__highlight_1"><pre><span></span><code>https://198.18.130.10/estado.html
+</code></pre></div>
+<p>You can also get there from the answer sheet, with the <strong>Environment Nodes Health</strong> link.</p>
+<p>The page runs the checks when it opens and takes a few seconds. <strong>Check now</strong> runs them again.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/health.png" data-desc-position="bottom"><img alt="Environment Nodes Health" src="../images/health.png"></a></p>
+<h2 aria-level="3" id="02-health-what-you-see">What you see<a class="headerlink" href="#02-health-what-you-see" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Banner at the top:</strong> green means that everything passed and you can start. Red tells you how many checks failed.</li>
+<li><strong>Servers:</strong> one card per server, with its IP and its role.</li>
+<li><strong>Exam environments:</strong> one box per question, with what that question needs.</li>
+</ul>
+<h2 aria-level="3" id="02-health-what-initial-state-means">What "initial state" means<a class="headerlink" href="#02-health-what-initial-state-means" title="Permanent link">¶</a></h2>
+<p>Some lines end with <em>(initial state)</em>. They confirm that the question has not been solved yet.</p>
+<p>After you solve a question, that line turns red. <strong>That is normal:</strong> it only means that you already changed it.</p></body></html></section><section class="print-page" id="03-simulator" heading-number="2.3"><html><head></head><body><h1 aria-level="2" id="03-simulator-3-the-simulator">3. The simulator<a class="headerlink" href="#03-simulator-3-the-simulator" title="Permanent link">¶</a></h1>
+<p>This is the main screen, and it works like the real exam: <strong>the question is on the left and the terminal is on the right</strong>.</p>
+<div class="highlight" id="03-simulator-__highlight_1"><pre><span></span><code>https://198.18.130.10
+</code></pre></div>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/simulator-numbered.png" data-desc-position="bottom"><img alt="Parts of the simulator" src="../images/simulator-numbered.png"></a></p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Part</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Question</strong></td>
+<td>The task you have to do, and the server where you do it</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Tabs</strong></td>
+<td>Terminal, Docs, Solution and Notes. See <a href="#05-tabs">The right side tabs</a></td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Answer sheet</strong></td>
+<td>Opens your progress, the general check and the resets, in a new tab</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Time remaining</strong></td>
+<td>The 2-hour clock of the exam</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Flag</strong></td>
+<td>Marks the question so you can come back to it</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Question menu</strong></td>
+<td>Goes to any question. The arrows ‹ › go to the previous or the next one</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Check this question</strong></td>
+<td>Checks only the question you are looking at</td>
+</tr>
+</tbody>
+</table>
+<h2 aria-level="3" id="03-simulator-the-clock">The clock<a class="headerlink" href="#03-simulator-the-clock" title="Permanent link">¶</a></h2>
+<p>The clock starts at 2:00:00 and does not move until you press ▶.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/timer-stopped.png" data-desc-position="bottom"><img alt="Clock stopped" src="../images/timer-stopped.png"></a></p>
+<p>While it runs, the same button pauses it (❚❚). The button with the arrow (↻) goes back to 2:00:00.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/timer-running.png" data-desc-position="bottom"><img alt="Clock running" src="../images/timer-running.png"></a></p>
+<blockquote>
+<p><strong>Note:</strong> the clock is only a reference. Nothing is blocked when it gets to zero.</p>
+</blockquote></body></html></section><section class="print-page" id="04-question" heading-number="2.4"><html><head></head><body><h1 aria-level="2" id="04-question-4-work-on-a-question">4. Work on a question<a class="headerlink" href="#04-question-4-work-on-a-question" title="Permanent link">¶</a></h1>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/question-panel.png" data-desc-position="bottom"><img alt="Left side of the simulator" src="../images/question-panel.png"></a></p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Part</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Title</strong></td>
+<td>The number and the topic of the question</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Server</strong></td>
+<td>The command to connect to the correct server</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Task</strong></td>
+<td>What you have to do</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Flag</strong></td>
+<td>Marks the question</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Previous / Next</strong></td>
+<td>Moves between questions</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Check this question</strong></td>
+<td>Checks your work on this question</td>
+</tr>
+</tbody>
+</table>
+<h2 aria-level="3" id="04-question-step-1-connect-to-the-correct-server">Step 1 - Connect to the correct server<a class="headerlink" href="#04-question-step-1-connect-to-the-correct-server" title="Permanent link">¶</a></h2>
+<p>Every question is solved on a different server. The blue box has the command.</p>
+<ol>
+<li>Click the command in the blue box: <strong>one click copies it</strong>.</li>
+<li>Paste it in the terminal and press Enter.</li>
+</ol>
+<p>You do not need a password. For example, for question 1:</p>
+<div class="highlight" id="04-question-__highlight_1"><pre><span></span><code>ssh<span class="w"> </span>migk8s-cp-0
+</code></pre></div>
+<blockquote>
+<p><strong>Tip:</strong> any text with a gray background in the question is also copied with one click: names, images, paths. This avoids typing mistakes.</p>
+</blockquote>
+<h2 aria-level="3" id="04-question-step-2-solve-the-task">Step 2 - Solve the task<a class="headerlink" href="#04-question-step-2-solve-the-task" title="Permanent link">¶</a></h2>
+<p>Use <code>kubectl</code> in the terminal as you would in the exam. The short name <code>k</code> also works. If you need to be root:</p>
+<div class="highlight" id="04-question-__highlight_2"><pre><span></span><code>sudo<span class="w"> </span>-i
+</code></pre></div>
+<h2 aria-level="3" id="04-question-step-3-go-back-before-the-next-question">Step 3 - Go back before the next question<a class="headerlink" href="#04-question-step-3-go-back-before-the-next-question" title="Permanent link">¶</a></h2>
+<p>When you finish, go back to <code>node-1</code>:</p>
+<div class="highlight" id="04-question-__highlight_3"><pre><span></span><code><span class="nb">exit</span>
+</code></pre></div>
+<p>If you used <code>sudo -i</code>, run <code>exit</code> twice. The prompt must say <code>cisco@node-1</code> before you connect to another server.</p>
+<h2 aria-level="3" id="04-question-flag-a-question">Flag a question<a class="headerlink" href="#04-question-flag-a-question" title="Permanent link">¶</a></h2>
+<p>If you want to leave a question for later, click <strong>⚑ Flag</strong>, next to the title or at the top. The button turns orange and the question shows a ⚑ in the menu. Click it again to remove the flag.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/flag.png" data-desc-position="bottom"><img alt="Flagged question" src="../images/flag.png"></a></p>
+<p>The flag is only a reminder: it does not change the result of the question.</p></body></html></section><section class="print-page" id="05-tabs" heading-number="2.5"><html><head></head><body><h1 aria-level="2" id="05-tabs-5-the-right-side-tabs">5. The right side tabs<a class="headerlink" href="#05-tabs-5-the-right-side-tabs" title="Permanent link">¶</a></h1>
+<h2 aria-level="3" id="05-tabs-terminal">Terminal<a class="headerlink" href="#05-tabs-terminal" title="Permanent link">¶</a></h2>
+<p>A real terminal on <code>node-1</code>, the server where you start. From here you connect to the server of each question.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/terminal.png" data-desc-position="bottom"><img alt="Terminal" src="../images/terminal.png"></a></p>
+<p>If the terminal does not respond, reload the page.</p>
+<h2 aria-level="3" id="05-tabs-docs">Docs<a class="headerlink" href="#05-tabs-docs" title="Permanent link">¶</a></h2>
+<p>The official Kubernetes documentation, which you can also use in the real exam. Use <strong>Search this site</strong> to find a topic. The results open in the same place, so you do not lose the question.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/docs.png" data-desc-position="bottom"><img alt="Docs" src="../images/docs.png"></a></p>
+<ul>
+<li><strong>⌂ Docs home</strong> goes back to the start of the documentation.</li>
+<li><strong>↗ Open in new tab</strong> opens it in another browser tab.</li>
+</ul>
+<h2 aria-level="3" id="05-tabs-solution">Solution<a class="headerlink" href="#05-tabs-solution" title="Permanent link">¶</a></h2>
+<p>The solution is hidden so you can try first.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/solution-hidden.png" data-desc-position="bottom"><img alt="Solution hidden" src="../images/solution-hidden.png"></a></p>
+<p>Click <strong>Show solution</strong> to see it step by step. Every block has a <strong>Copy</strong> button.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/solution-shown.png" data-desc-position="bottom"><img alt="Solution shown" src="../images/solution-shown.png"></a></p>
+<blockquote>
+<p><strong>Note:</strong> the real exam does not have this tab.</p>
+</blockquote>
+<h2 aria-level="3" id="05-tabs-notes">Notes<a class="headerlink" href="#05-tabs-notes" title="Permanent link">¶</a></h2>
+<p>A space to write your own notes. There is one per question, and they are saved in your browser.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/notes.png" data-desc-position="bottom"><img alt="Notes" src="../images/notes.png"></a></p></body></html></section><section class="print-page" id="06-check" heading-number="2.6"><html><head></head><body><h1 aria-level="2" id="06-check-6-check-your-answers">6. Check your answers<a class="headerlink" href="#06-check-6-check-your-answers" title="Permanent link">¶</a></h1>
+<p>There are two ways: <strong>one question</strong> from the simulator, or <strong>all of them</strong> from the answer sheet.</p>
+<h2 aria-level="3" id="06-check-check-only-one-question">Check only one question<a class="headerlink" href="#06-check-check-only-one-question" title="Permanent link">¶</a></h2>
+<p>At the bottom of the question, click <strong>Check this question</strong>. After a few seconds, a message in the lower left corner says how many tasks are complete.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/check-question.png" data-desc-position="bottom"><img alt="Check this question" src="../images/check-question.png"></a></p>
+<h2 aria-level="3" id="06-check-check-all-the-questions">Check all the questions<a class="headerlink" href="#06-check-check-all-the-questions" title="Permanent link">¶</a></h2>
+<p>Click <strong>Answer sheet</strong> at the top of the simulator, or open it directly:</p>
+<div class="highlight" id="06-check-__highlight_1"><pre><span></span><code>https://198.18.130.10/hoja.html
+</code></pre></div>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/answer-sheet-numbered.png" data-desc-position="bottom"><img alt="Answer sheet" src="../images/answer-sheet-numbered.png"></a></p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Part</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Check all</strong></td>
+<td>Checks all the questions</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Circles</strong></td>
+<td>The progress of each question. Click one to open that question</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Status</strong></td>
+<td>Not started, In progress or Complete</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Check</strong></td>
+<td>Checks only that question and shows the detail</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Reset</strong></td>
+<td>Starts that question again. See <a href="#07-reset">Reset a question</a></td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Environment Nodes Health</strong></td>
+<td>Opens the health page</td>
+</tr>
+</tbody>
+</table>
+<h3 aria-level="4" id="06-check-what-the-colors-mean">What the colors mean<a class="headerlink" href="#06-check-what-the-colors-mean" title="Permanent link">¶</a></h3>
+<table>
+<thead>
+<tr>
+<th>Color</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Green</td>
+<td>Complete: all the tasks are correct</td>
+</tr>
+<tr>
+<td>Yellow</td>
+<td>In progress: some tasks are correct</td>
+</tr>
+<tr>
+<td>Pink</td>
+<td>Not started: no task is correct yet</td>
+</tr>
+</tbody>
+</table>
+<h3 aria-level="4" id="06-check-see-what-is-missing">See what is missing<a class="headerlink" href="#06-check-see-what-is-missing" title="Permanent link">¶</a></h3>
+<p>Click <strong>Check</strong> on a question to see its tasks. In this example, the traffic percentages of question 3 are still wrong:</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/check-one.png" data-desc-position="bottom"><img alt="Detail of one question" src="../images/check-one.png"></a></p>
+<p>Fix it in the terminal and click <strong>Check</strong> again. You can check as many times as you want.</p></body></html></section><section class="print-page" id="07-reset" heading-number="2.7"><html><head></head><body><h1 aria-level="2" id="07-reset-7-reset-a-question">7. Reset a question<a class="headerlink" href="#07-reset-7-reset-a-question" title="Permanent link">¶</a></h1>
+<p>Reset puts <strong>one question</strong> back to how it was at the beginning. The other questions do not change.</p>
+<p>It is done from the answer sheet:</p>
+<div class="highlight" id="07-reset-__highlight_1"><pre><span></span><code>https://198.18.130.10/hoja.html
+</code></pre></div>
+<h2 aria-level="3" id="07-reset-step-1-click-reset">Step 1 - Click Reset<a class="headerlink" href="#07-reset-step-1-click-reset" title="Permanent link">¶</a></h2>
+<p>Click <strong>↺ Reset</strong> on the row of the question.</p>
+<h2 aria-level="3" id="07-reset-step-2-confirm">Step 2 - Confirm<a class="headerlink" href="#07-reset-step-2-confirm" title="Permanent link">¶</a></h2>
+<p>The lab asks you to confirm, so you do not delete your work by accident. The button turns red and says <strong>Confirm reset</strong>. Click it <strong>a second time</strong>.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/reset-confirm.png" data-desc-position="bottom"><img alt="Confirm the reset" src="../images/reset-confirm.png"></a></p>
+<p>If you do not click it, it goes back to normal after 8 seconds and nothing is deleted.</p>
+<h2 aria-level="3" id="07-reset-step-3-wait">Step 3 - Wait<a class="headerlink" href="#07-reset-step-3-wait" title="Permanent link">¶</a></h2>
+<p>The button says <strong>Resetting…</strong> and the message shows the seconds. It usually takes a few seconds. Only one question can be reset at a time.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/reset-running.png" data-desc-position="bottom"><img alt="Reset in progress" src="../images/reset-running.png"></a></p>
+<h2 aria-level="3" id="07-reset-step-4-done">Step 4 - Done<a class="headerlink" href="#07-reset-step-4-done" title="Permanent link">¶</a></h2>
+<p>The green message confirms it, and the question goes back to <strong>Not started</strong>.</p>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="../images/reset-done.png" data-desc-position="bottom"><img alt="Reset finished" src="../images/reset-done.png"></a></p>
+<blockquote>
+<p><strong>Important:</strong> a reset deletes what you did in that question and it cannot be undone.</p>
+</blockquote></body></html></section></section><section class="print-page" id="08-questions" heading-number="3"><html><head></head><body><h1 id="08-questions-questions">Questions<a class="headerlink" href="#08-questions-questions" title="Permanent link">¶</a></h1>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Question</th>
+<th>Server</th>
+<th>Tasks checked</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Three Container share volume</td>
+<td><code>migk8s-cp-0</code></td>
+<td>4</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Horizontal Pod Autoscaler (Memory utilization)</td>
+<td><code>appk8s-cp-0</code></td>
+<td>3</td>
+</tr>
+<tr>
+<td>3</td>
+<td>HTTPRoute</td>
+<td><code>opsk8s-cp-0</code></td>
+<td>3</td>
+</tr>
+<tr>
+<td>4</td>
+<td>StorageClass</td>
+<td><code>cnik8s-cp-0</code></td>
+<td>4</td>
+</tr>
+<tr>
+<td>5</td>
+<td>HELM (update repo)</td>
+<td><code>upgk8s-cp-0</code></td>
+<td>2</td>
+</tr>
+</tbody>
+</table>
+<p>Each question is on its own cluster, so what you do in one does not affect the others, and you can solve them in any order.</p>
+<h2 id="08-questions-what-each-one-practices">What each one practices<a class="headerlink" href="#08-questions-what-each-one-practices" title="Permanent link">¶</a></h2>
+<ul>
+<li><strong>Question 1:</strong> a Pod with three containers that share a temporary volume, and an environment variable with the name of the node.</li>
+<li><strong>Question 2:</strong> an autoscaler based on memory, from a file that already exists in <code>/root</code>.</li>
+<li><strong>Question 3:</strong> splitting traffic between two Services with the Gateway API.</li>
+<li><strong>Question 4:</strong> a StorageClass set as the default.</li>
+<li><strong>Question 5:</strong> updating a Helm repository and upgrading a release.</li>
+</ul>
+<p>The full text of each question is in the simulator, and the step-by-step answer is in its <strong>Solution</strong> tab.</p></body></html></section><section class="print-page" id="09-topology" heading-number="4"><html><head></head><body><h1 id="09-topology-topology">Topology<a class="headerlink" href="#09-topology-topology" title="Permanent link">¶</a></h1>
+<p>All the servers are on the network <code>198.18.128.0/18</code>, inside the dCloud session.</p>
+<table>
+<thead>
+<tr>
+<th>Server</th>
+<th>IP</th>
+<th>Cluster</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>node-1</code></td>
+<td>198.18.130.10</td>
+<td>-</td>
+<td>Start point: web page, terminal and <code>kubectl</code></td>
+</tr>
+<tr>
+<td><code>migk8s-cp-0</code></td>
+<td>198.18.130.41</td>
+<td><code>migk8s</code></td>
+<td>Single node (question 1)</td>
+</tr>
+<tr>
+<td><code>appk8s-cp-0</code></td>
+<td>198.18.130.11</td>
+<td><code>appk8s</code></td>
+<td>Control plane (question 2)</td>
+</tr>
+<tr>
+<td><code>appk8s-node-0</code></td>
+<td>198.18.130.12</td>
+<td><code>appk8s</code></td>
+<td>Worker</td>
+</tr>
+<tr>
+<td><code>appk8s-node-1</code></td>
+<td>198.18.130.13</td>
+<td><code>appk8s</code></td>
+<td>Worker</td>
+</tr>
+<tr>
+<td><code>opsk8s-cp-0</code></td>
+<td>198.18.130.21</td>
+<td><code>opsk8s</code></td>
+<td>Control plane (question 3)</td>
+</tr>
+<tr>
+<td><code>opsk8s-node-0</code></td>
+<td>198.18.130.22</td>
+<td><code>opsk8s</code></td>
+<td>Worker</td>
+</tr>
+<tr>
+<td><code>opsk8s-node-1</code></td>
+<td>198.18.130.23</td>
+<td><code>opsk8s</code></td>
+<td>Worker</td>
+</tr>
+<tr>
+<td><code>cnik8s-cp-0</code></td>
+<td>198.18.130.51</td>
+<td><code>cnik8s</code></td>
+<td>Single node (question 4)</td>
+</tr>
+<tr>
+<td><code>upgk8s-cp-0</code></td>
+<td>198.18.130.32</td>
+<td><code>upgk8s</code></td>
+<td>Single node (question 5)</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Note:</strong> the dCloud session also shows <code>cri-node-0</code>. This demo does not use it.</p>
+</blockquote>
+<h2 id="09-topology-users">Users<a class="headerlink" href="#09-topology-users" title="Permanent link">¶</a></h2>
+<table>
+<thead>
+<tr>
+<th>Where</th>
+<th>User</th>
+<th>How you log in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>node-1</code></td>
+<td><code>cisco</code></td>
+<td>The Terminal tab is already logged in</td>
+</tr>
+<tr>
+<td>The other servers</td>
+<td><code>kubestronaut</code></td>
+<td><code>ssh &lt;server&gt;</code> from <code>node-1</code>, without a password</td>
+</tr>
+</tbody>
+</table>
+<p><code>sudo -i</code> does not ask for a password on the servers of the questions.</p></body></html></section><section class="print-page" id="10-troubleshooting" heading-number="5"><html><head></head><body><h1 id="10-troubleshooting-troubleshooting">Troubleshooting<a class="headerlink" href="#10-troubleshooting-troubleshooting" title="Permanent link">¶</a></h1>
+<table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The page does not open</td>
+<td>Check that the VPN is connected and that the dCloud session is still active</td>
+</tr>
+<tr>
+<td>The page opened before and now it does not</td>
+<td>The VPN may have disconnected: connect it again and reload</td>
+</tr>
+<tr>
+<td>"Your connection is not private"</td>
+<td>It is expected. Click <strong>Advanced</strong> and <strong>Proceed</strong>. See <a href="#01-access">Access the lab</a></td>
+</tr>
+<tr>
+<td>The terminal is blank or does not respond</td>
+<td>Reload the page</td>
+</tr>
+<tr>
+<td>Something is red on the health page before you start</td>
+<td>Wait two minutes and click <strong>Check now</strong>: the servers may still be booting</td>
+</tr>
+<tr>
+<td>A line with <em>(initial state)</em> is red</td>
+<td>It is normal if you already solved that question</td>
+</tr>
+<tr>
+<td><code>kubectl</code> shows objects you do not expect</td>
+<td>You are on another server. Run <code>exit</code> and connect to the server of the question</td>
+</tr>
+<tr>
+<td>A question does not turn green</td>
+<td>In the answer sheet click <strong>Check</strong> on that question to see which task is missing</td>
+</tr>
+<tr>
+<td>You want to start a question again</td>
+<td>Use <strong>Reset</strong>. See <a href="#07-reset">Reset a question</a></td>
+</tr>
+<tr>
+<td><code>REMOTE HOST IDENTIFICATION HAS CHANGED</code></td>
+<td>It only happens if you use SSH from your own computer after another session. Use the Terminal tab</td>
+</tr>
+</tbody>
+</table>
+<h2 id="10-troubleshooting-is-my-work-saved">Is my work saved?<a class="headerlink" href="#10-troubleshooting-is-my-work-saved" title="Permanent link">¶</a></h2>
+<p>Your work stays while the dCloud session is active. When the session ends, everything goes back to the version saved by the owner of the lab.</p></body></html></section></div><style>.print-site-enumerate-headings [id="index"] h2:before { content: '1.' counter(counter-1-h2) ' ' }
+.print-site-enumerate-headings [id="index"] h2 { counter-reset: counter-1-h3 counter-1-h4 counter-1-h5 counter-1-h6; counter-increment: counter-1-h2 }
+.print-site-enumerate-headings [id="index"] h3:before { content: '1.' counter(counter-1-h2) '.' counter(counter-1-h3) ' ' }
+.print-site-enumerate-headings [id="index"] h3 { counter-reset: counter-1-h4 counter-1-h5 counter-1-h6; counter-increment: counter-1-h3 }
+.print-site-enumerate-headings [id="index"] h4:before { content: '1.' counter(counter-1-h2) '.' counter(counter-1-h3) '.' counter(counter-1-h4) ' ' }
+.print-site-enumerate-headings [id="index"] h4 { counter-reset: counter-1-h5 counter-1-h6; counter-increment: counter-1-h4 }
+.print-site-enumerate-headings [id="index"] h5:before { content: '1.' counter(counter-1-h2) '.' counter(counter-1-h3) '.' counter(counter-1-h4) '.' counter(counter-1-h5) ' ' }
+.print-site-enumerate-headings [id="index"] h5 { counter-reset: counter-1-h6; counter-increment: counter-1-h5 }
+.print-site-enumerate-headings [id="index"] h6:before { content: '1.' counter(counter-1-h2) '.' counter(counter-1-h3) '.' counter(counter-1-h4) '.' counter(counter-1-h5) '.' counter(counter-1-h6) ' ' }
+.print-site-enumerate-headings [id="index"] h6 { counter-increment: counter-1-h6 }
+.print-site-enumerate-headings [id="01-access"] h2:before { content: '2.1.' counter(counter-2-1-h2) ' ' }
+.print-site-enumerate-headings [id="01-access"] h2 { counter-reset: counter-2-1-h3 counter-2-1-h4 counter-2-1-h5; counter-increment: counter-2-1-h2 }
+.print-site-enumerate-headings [id="01-access"] h3:before { content: '2.1.' counter(counter-2-1-h2) '.' counter(counter-2-1-h3) ' ' }
+.print-site-enumerate-headings [id="01-access"] h3 { counter-reset: counter-2-1-h4 counter-2-1-h5; counter-increment: counter-2-1-h3 }
+.print-site-enumerate-headings [id="01-access"] h4:before { content: '2.1.' counter(counter-2-1-h2) '.' counter(counter-2-1-h3) '.' counter(counter-2-1-h4) ' ' }
+.print-site-enumerate-headings [id="01-access"] h4 { counter-reset: counter-2-1-h5; counter-increment: counter-2-1-h4 }
+.print-site-enumerate-headings [id="01-access"] h5:before { content: '2.1.' counter(counter-2-1-h2) '.' counter(counter-2-1-h3) '.' counter(counter-2-1-h4) '.' counter(counter-2-1-h5) ' ' }
+.print-site-enumerate-headings [id="01-access"] h5 { counter-increment: counter-2-1-h5 }
+.print-site-enumerate-headings [id="02-health"] h2:before { content: '2.2.' counter(counter-2-2-h2) ' ' }
+.print-site-enumerate-headings [id="02-health"] h2 { counter-reset: counter-2-2-h3 counter-2-2-h4 counter-2-2-h5; counter-increment: counter-2-2-h2 }
+.print-site-enumerate-headings [id="02-health"] h3:before { content: '2.2.' counter(counter-2-2-h2) '.' counter(counter-2-2-h3) ' ' }
+.print-site-enumerate-headings [id="02-health"] h3 { counter-reset: counter-2-2-h4 counter-2-2-h5; counter-increment: counter-2-2-h3 }
+.print-site-enumerate-headings [id="02-health"] h4:before { content: '2.2.' counter(counter-2-2-h2) '.' counter(counter-2-2-h3) '.' counter(counter-2-2-h4) ' ' }
+.print-site-enumerate-headings [id="02-health"] h4 { counter-reset: counter-2-2-h5; counter-increment: counter-2-2-h4 }
+.print-site-enumerate-headings [id="02-health"] h5:before { content: '2.2.' counter(counter-2-2-h2) '.' counter(counter-2-2-h3) '.' counter(counter-2-2-h4) '.' counter(counter-2-2-h5) ' ' }
+.print-site-enumerate-headings [id="02-health"] h5 { counter-increment: counter-2-2-h5 }
+.print-site-enumerate-headings [id="03-simulator"] h2:before { content: '2.3.' counter(counter-2-3-h2) ' ' }
+.print-site-enumerate-headings [id="03-simulator"] h2 { counter-reset: counter-2-3-h3 counter-2-3-h4 counter-2-3-h5; counter-increment: counter-2-3-h2 }
+.print-site-enumerate-headings [id="03-simulator"] h3:before { content: '2.3.' counter(counter-2-3-h2) '.' counter(counter-2-3-h3) ' ' }
+.print-site-enumerate-headings [id="03-simulator"] h3 { counter-reset: counter-2-3-h4 counter-2-3-h5; counter-increment: counter-2-3-h3 }
+.print-site-enumerate-headings [id="03-simulator"] h4:before { content: '2.3.' counter(counter-2-3-h2) '.' counter(counter-2-3-h3) '.' counter(counter-2-3-h4) ' ' }
+.print-site-enumerate-headings [id="03-simulator"] h4 { counter-reset: counter-2-3-h5; counter-increment: counter-2-3-h4 }
+.print-site-enumerate-headings [id="03-simulator"] h5:before { content: '2.3.' counter(counter-2-3-h2) '.' counter(counter-2-3-h3) '.' counter(counter-2-3-h4) '.' counter(counter-2-3-h5) ' ' }
+.print-site-enumerate-headings [id="03-simulator"] h5 { counter-increment: counter-2-3-h5 }
+.print-site-enumerate-headings [id="04-question"] h2:before { content: '2.4.' counter(counter-2-4-h2) ' ' }
+.print-site-enumerate-headings [id="04-question"] h2 { counter-reset: counter-2-4-h3 counter-2-4-h4 counter-2-4-h5; counter-increment: counter-2-4-h2 }
+.print-site-enumerate-headings [id="04-question"] h3:before { content: '2.4.' counter(counter-2-4-h2) '.' counter(counter-2-4-h3) ' ' }
+.print-site-enumerate-headings [id="04-question"] h3 { counter-reset: counter-2-4-h4 counter-2-4-h5; counter-increment: counter-2-4-h3 }
+.print-site-enumerate-headings [id="04-question"] h4:before { content: '2.4.' counter(counter-2-4-h2) '.' counter(counter-2-4-h3) '.' counter(counter-2-4-h4) ' ' }
+.print-site-enumerate-headings [id="04-question"] h4 { counter-reset: counter-2-4-h5; counter-increment: counter-2-4-h4 }
+.print-site-enumerate-headings [id="04-question"] h5:before { content: '2.4.' counter(counter-2-4-h2) '.' counter(counter-2-4-h3) '.' counter(counter-2-4-h4) '.' counter(counter-2-4-h5) ' ' }
+.print-site-enumerate-headings [id="04-question"] h5 { counter-increment: counter-2-4-h5 }
+.print-site-enumerate-headings [id="05-tabs"] h2:before { content: '2.5.' counter(counter-2-5-h2) ' ' }
+.print-site-enumerate-headings [id="05-tabs"] h2 { counter-reset: counter-2-5-h3 counter-2-5-h4 counter-2-5-h5; counter-increment: counter-2-5-h2 }
+.print-site-enumerate-headings [id="05-tabs"] h3:before { content: '2.5.' counter(counter-2-5-h2) '.' counter(counter-2-5-h3) ' ' }
+.print-site-enumerate-headings [id="05-tabs"] h3 { counter-reset: counter-2-5-h4 counter-2-5-h5; counter-increment: counter-2-5-h3 }
+.print-site-enumerate-headings [id="05-tabs"] h4:before { content: '2.5.' counter(counter-2-5-h2) '.' counter(counter-2-5-h3) '.' counter(counter-2-5-h4) ' ' }
+.print-site-enumerate-headings [id="05-tabs"] h4 { counter-reset: counter-2-5-h5; counter-increment: counter-2-5-h4 }
+.print-site-enumerate-headings [id="05-tabs"] h5:before { content: '2.5.' counter(counter-2-5-h2) '.' counter(counter-2-5-h3) '.' counter(counter-2-5-h4) '.' counter(counter-2-5-h5) ' ' }
+.print-site-enumerate-headings [id="05-tabs"] h5 { counter-increment: counter-2-5-h5 }
+.print-site-enumerate-headings [id="06-check"] h2:before { content: '2.6.' counter(counter-2-6-h2) ' ' }
+.print-site-enumerate-headings [id="06-check"] h2 { counter-reset: counter-2-6-h3 counter-2-6-h4 counter-2-6-h5; counter-increment: counter-2-6-h2 }
+.print-site-enumerate-headings [id="06-check"] h3:before { content: '2.6.' counter(counter-2-6-h2) '.' counter(counter-2-6-h3) ' ' }
+.print-site-enumerate-headings [id="06-check"] h3 { counter-reset: counter-2-6-h4 counter-2-6-h5; counter-increment: counter-2-6-h3 }
+.print-site-enumerate-headings [id="06-check"] h4:before { content: '2.6.' counter(counter-2-6-h2) '.' counter(counter-2-6-h3) '.' counter(counter-2-6-h4) ' ' }
+.print-site-enumerate-headings [id="06-check"] h4 { counter-reset: counter-2-6-h5; counter-increment: counter-2-6-h4 }
+.print-site-enumerate-headings [id="06-check"] h5:before { content: '2.6.' counter(counter-2-6-h2) '.' counter(counter-2-6-h3) '.' counter(counter-2-6-h4) '.' counter(counter-2-6-h5) ' ' }
+.print-site-enumerate-headings [id="06-check"] h5 { counter-increment: counter-2-6-h5 }
+.print-site-enumerate-headings [id="07-reset"] h2:before { content: '2.7.' counter(counter-2-7-h2) ' ' }
+.print-site-enumerate-headings [id="07-reset"] h2 { counter-reset: counter-2-7-h3 counter-2-7-h4 counter-2-7-h5; counter-increment: counter-2-7-h2 }
+.print-site-enumerate-headings [id="07-reset"] h3:before { content: '2.7.' counter(counter-2-7-h2) '.' counter(counter-2-7-h3) ' ' }
+.print-site-enumerate-headings [id="07-reset"] h3 { counter-reset: counter-2-7-h4 counter-2-7-h5; counter-increment: counter-2-7-h3 }
+.print-site-enumerate-headings [id="07-reset"] h4:before { content: '2.7.' counter(counter-2-7-h2) '.' counter(counter-2-7-h3) '.' counter(counter-2-7-h4) ' ' }
+.print-site-enumerate-headings [id="07-reset"] h4 { counter-reset: counter-2-7-h5; counter-increment: counter-2-7-h4 }
+.print-site-enumerate-headings [id="07-reset"] h5:before { content: '2.7.' counter(counter-2-7-h2) '.' counter(counter-2-7-h3) '.' counter(counter-2-7-h4) '.' counter(counter-2-7-h5) ' ' }
+.print-site-enumerate-headings [id="07-reset"] h5 { counter-increment: counter-2-7-h5 }
+.print-site-enumerate-headings [id="08-questions"] h2:before { content: '3.' counter(counter-3-h2) ' ' }
+.print-site-enumerate-headings [id="08-questions"] h2 { counter-reset: counter-3-h3 counter-3-h4 counter-3-h5 counter-3-h6; counter-increment: counter-3-h2 }
+.print-site-enumerate-headings [id="08-questions"] h3:before { content: '3.' counter(counter-3-h2) '.' counter(counter-3-h3) ' ' }
+.print-site-enumerate-headings [id="08-questions"] h3 { counter-reset: counter-3-h4 counter-3-h5 counter-3-h6; counter-increment: counter-3-h3 }
+.print-site-enumerate-headings [id="08-questions"] h4:before { content: '3.' counter(counter-3-h2) '.' counter(counter-3-h3) '.' counter(counter-3-h4) ' ' }
+.print-site-enumerate-headings [id="08-questions"] h4 { counter-reset: counter-3-h5 counter-3-h6; counter-increment: counter-3-h4 }
+.print-site-enumerate-headings [id="08-questions"] h5:before { content: '3.' counter(counter-3-h2) '.' counter(counter-3-h3) '.' counter(counter-3-h4) '.' counter(counter-3-h5) ' ' }
+.print-site-enumerate-headings [id="08-questions"] h5 { counter-reset: counter-3-h6; counter-increment: counter-3-h5 }
+.print-site-enumerate-headings [id="08-questions"] h6:before { content: '3.' counter(counter-3-h2) '.' counter(counter-3-h3) '.' counter(counter-3-h4) '.' counter(counter-3-h5) '.' counter(counter-3-h6) ' ' }
+.print-site-enumerate-headings [id="08-questions"] h6 { counter-increment: counter-3-h6 }
+.print-site-enumerate-headings [id="09-topology"] h2:before { content: '4.' counter(counter-4-h2) ' ' }
+.print-site-enumerate-headings [id="09-topology"] h2 { counter-reset: counter-4-h3 counter-4-h4 counter-4-h5 counter-4-h6; counter-increment: counter-4-h2 }
+.print-site-enumerate-headings [id="09-topology"] h3:before { content: '4.' counter(counter-4-h2) '.' counter(counter-4-h3) ' ' }
+.print-site-enumerate-headings [id="09-topology"] h3 { counter-reset: counter-4-h4 counter-4-h5 counter-4-h6; counter-increment: counter-4-h3 }
+.print-site-enumerate-headings [id="09-topology"] h4:before { content: '4.' counter(counter-4-h2) '.' counter(counter-4-h3) '.' counter(counter-4-h4) ' ' }
+.print-site-enumerate-headings [id="09-topology"] h4 { counter-reset: counter-4-h5 counter-4-h6; counter-increment: counter-4-h4 }
+.print-site-enumerate-headings [id="09-topology"] h5:before { content: '4.' counter(counter-4-h2) '.' counter(counter-4-h3) '.' counter(counter-4-h4) '.' counter(counter-4-h5) ' ' }
+.print-site-enumerate-headings [id="09-topology"] h5 { counter-reset: counter-4-h6; counter-increment: counter-4-h5 }
+.print-site-enumerate-headings [id="09-topology"] h6:before { content: '4.' counter(counter-4-h2) '.' counter(counter-4-h3) '.' counter(counter-4-h4) '.' counter(counter-4-h5) '.' counter(counter-4-h6) ' ' }
+.print-site-enumerate-headings [id="09-topology"] h6 { counter-increment: counter-4-h6 }
+.print-site-enumerate-headings [id="10-troubleshooting"] h2:before { content: '5.' counter(counter-5-h2) ' ' }
+.print-site-enumerate-headings [id="10-troubleshooting"] h2 { counter-reset: counter-5-h3 counter-5-h4 counter-5-h5 counter-5-h6; counter-increment: counter-5-h2 }
+.print-site-enumerate-headings [id="10-troubleshooting"] h3:before { content: '5.' counter(counter-5-h2) '.' counter(counter-5-h3) ' ' }
+.print-site-enumerate-headings [id="10-troubleshooting"] h3 { counter-reset: counter-5-h4 counter-5-h5 counter-5-h6; counter-increment: counter-5-h3 }
+.print-site-enumerate-headings [id="10-troubleshooting"] h4:before { content: '5.' counter(counter-5-h2) '.' counter(counter-5-h3) '.' counter(counter-5-h4) ' ' }
+.print-site-enumerate-headings [id="10-troubleshooting"] h4 { counter-reset: counter-5-h5 counter-5-h6; counter-increment: counter-5-h4 }
+.print-site-enumerate-headings [id="10-troubleshooting"] h5:before { content: '5.' counter(counter-5-h2) '.' counter(counter-5-h3) '.' counter(counter-5-h4) '.' counter(counter-5-h5) ' ' }
+.print-site-enumerate-headings [id="10-troubleshooting"] h5 { counter-reset: counter-5-h6; counter-increment: counter-5-h5 }
+.print-site-enumerate-headings [id="10-troubleshooting"] h6:before { content: '5.' counter(counter-5-h2) '.' counter(counter-5-h3) '.' counter(counter-5-h4) '.' counter(counter-5-h5) '.' counter(counter-5-h6) ' ' }
+.print-site-enumerate-headings [id="10-troubleshooting"] h6 { counter-increment: counter-5-h6 }</style><style>.md-sidebar--primary, .md-tabs, .md-search, .navbar { display: none !important; }</style>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.top", "navigation.footer", "search.suggest", "content.code.copy", "toc.integrate"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
