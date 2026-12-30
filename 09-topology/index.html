@@ -755,6 +755,28 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix="">
       
         <li class="md-nav__item">
+  <a href="#what-you-see-in-dcloud" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What you see in dCloud
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#all-the-servers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        All the servers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#users" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -821,6 +843,10 @@
 
 
 <h1 id="topology">Topology<a class="headerlink" href="#topology" title="Permanent link">¶</a></h1>
+<h2 id="what-you-see-in-dcloud">What you see in dCloud<a class="headerlink" href="#what-you-see-in-dcloud" title="Permanent link">¶</a></h2>
+<p>When you open the session in dCloud, the diagram shows <strong>only one server: Lab Access Web</strong>. That server is <code>node-1</code>, where the web page and the terminal of the lab run.</p>
+<p>The other servers are <strong>hidden on purpose</strong>. They are running, but you do not need to open them from dCloud: you connect to them from the terminal of the simulator, with the <code>ssh</code> command of each question.</p>
+<h2 id="all-the-servers">All the servers<a class="headerlink" href="#all-the-servers" title="Permanent link">¶</a></h2>
 <p>All the servers are on the network <code>198.18.128.0/18</code>, inside the dCloud session.</p>
 <table>
 <thead>
@@ -833,7 +859,7 @@
 </thead>
 <tbody>
 <tr>
-<td><code>node-1</code></td>
+<td><code>node-1</code> (<strong>Lab Access Web</strong> in dCloud)</td>
 <td>198.18.130.10</td>
 <td>-</td>
 <td>Start point: web page, terminal and <code>kubectl</code></td>
@@ -894,9 +920,6 @@
 </tr>
 </tbody>
 </table>
-<blockquote>
-<p><strong>Note:</strong> the dCloud session also shows <code>cri-node-0</code>. This demo does not use it.</p>
-</blockquote>
 <h2 id="users">Users<a class="headerlink" href="#users" title="Permanent link">¶</a></h2>
 <table>
 <thead>

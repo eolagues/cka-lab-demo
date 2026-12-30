@@ -877,6 +877,8 @@
 <li>Find <strong>Kubernetes CKA - Demo</strong> and wait until it is active.</li>
 <li>Click <strong>View</strong> to open the session.</li>
 </ol>
+<p>The diagram shows only <strong>Lab Access Web</strong>. The other servers are hidden, but they are running. See <a href="#09-topology">Topology</a>.</p>
+<p>The documentation link of the session opens this guide.</p>
 <blockquote>
 <p><strong>Note:</strong> after the session starts, give the servers a few minutes to boot.</p>
 </blockquote>
@@ -1242,6 +1244,10 @@
 <li><strong>Question 5:</strong> updating a Helm repository and upgrading a release.</li>
 </ul>
 <p>The full text of each question is in the simulator, and the step-by-step answer is in its <strong>Solution</strong> tab.</p></body></html></section><section class="print-page" id="09-topology" heading-number="4"><html><head></head><body><h1 id="09-topology-topology">Topology<a class="headerlink" href="#09-topology-topology" title="Permanent link">¶</a></h1>
+<h2 id="09-topology-what-you-see-in-dcloud">What you see in dCloud<a class="headerlink" href="#09-topology-what-you-see-in-dcloud" title="Permanent link">¶</a></h2>
+<p>When you open the session in dCloud, the diagram shows <strong>only one server: Lab Access Web</strong>. That server is <code>node-1</code>, where the web page and the terminal of the lab run.</p>
+<p>The other servers are <strong>hidden on purpose</strong>. They are running, but you do not need to open them from dCloud: you connect to them from the terminal of the simulator, with the <code>ssh</code> command of each question.</p>
+<h2 id="09-topology-all-the-servers">All the servers<a class="headerlink" href="#09-topology-all-the-servers" title="Permanent link">¶</a></h2>
 <p>All the servers are on the network <code>198.18.128.0/18</code>, inside the dCloud session.</p>
 <table>
 <thead>
@@ -1254,7 +1260,7 @@
 </thead>
 <tbody>
 <tr>
-<td><code>node-1</code></td>
+<td><code>node-1</code> (<strong>Lab Access Web</strong> in dCloud)</td>
 <td>198.18.130.10</td>
 <td>-</td>
 <td>Start point: web page, terminal and <code>kubectl</code></td>
@@ -1315,9 +1321,6 @@
 </tr>
 </tbody>
 </table>
-<blockquote>
-<p><strong>Note:</strong> the dCloud session also shows <code>cri-node-0</code>. This demo does not use it.</p>
-</blockquote>
 <h2 id="09-topology-users">Users<a class="headerlink" href="#09-topology-users" title="Permanent link">¶</a></h2>
 <table>
 <thead>
