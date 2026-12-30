@@ -47,13 +47,11 @@ In the session view:
 
 ## Step 4 - Open the lab
 
-Copy **one** of these addresses and paste it in the browser. Both open the same lab.
+With the VPN connected, there are two ways to open the lab. Both take you to the same simulator.
 
-**HTTPS** (the browser shows a certificate warning the first time, see Step 5):
+### Option A - Copy the address
 
-```text
-https://198.18.130.10
-```
+Copy **one** of these addresses and paste it in the browser.
 
 **HTTP** (no warning):
 
@@ -61,7 +59,23 @@ https://198.18.130.10
 http://198.18.130.10
 ```
 
-This opens the simulator. You do not need any other address: everything else opens with the buttons and links inside the lab.
+**HTTPS** (the browser shows a certificate warning the first time, see Step 5):
+
+```text
+https://198.18.130.10
+```
+
+### Option B - Open it from dCloud
+
+1. In the diagram of the session, click **Lab Access Web**. A panel opens on the left.
+2. In that panel, click **Remote Access** to expand it.
+3. Click **Internal URL 1** (HTTP) or **Internal URL 2** (HTTPS).
+
+<img src="images/dcloud-urls.png" alt="Lab Access Web, Remote Access and the two URLs" width="700">
+
+> **Note:** these links also need the VPN. If the page does not open, go back to Step 3.
+
+You do not need any other address: everything else opens with the buttons and links inside the lab.
 
 ## Step 5 - Accept the certificate (only when you connect with HTTPS)
 
