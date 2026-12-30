@@ -22,7 +22,13 @@ The documentation link of the session opens this guide.
 
 ## Step 2 - Get the VPN details
 
-In the session view, open the panel on the left and expand **Cisco Secure Client Credentials**. It shows three values:
+In the session view:
+
+1. Click **Info**, in the bar at the top. A panel opens on the left.
+2. In that panel, click **Cisco Secure Client Credentials** to expand it.
+3. Copy the three values. You will use them in the next step.
+
+<img src="images/vpn-details.png" alt="Info, Cisco Secure Client Credentials and the VPN details" width="560">
 
 | Field | What it is |
 |---|---|
