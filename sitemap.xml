@@ -1,47 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
-         <loc>https://eolagues.github.io/cka-lab-demo/</loc>
+         <loc>https://eolagues.github.io/cka-lab-demo/index.html</loc>
          <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://eolagues.github.io/cka-lab-demo/01-access/</loc>
+         <loc>https://eolagues.github.io/cka-lab-demo/01-access.html</loc>
          <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://eolagues.github.io/cka-lab-demo/02-health/</loc>
+         <loc>https://eolagues.github.io/cka-lab-demo/02-simulator.html</loc>
          <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://eolagues.github.io/cka-lab-demo/03-simulator/</loc>
+         <loc>https://eolagues.github.io/cka-lab-demo/03-question.html</loc>
          <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://eolagues.github.io/cka-lab-demo/04-question/</loc>
+         <loc>https://eolagues.github.io/cka-lab-demo/04-tabs.html</loc>
          <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://eolagues.github.io/cka-lab-demo/05-tabs/</loc>
+         <loc>https://eolagues.github.io/cka-lab-demo/05-check.html</loc>
          <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://eolagues.github.io/cka-lab-demo/06-check/</loc>
+         <loc>https://eolagues.github.io/cka-lab-demo/06-reset.html</loc>
          <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://eolagues.github.io/cka-lab-demo/07-reset/</loc>
+         <loc>https://eolagues.github.io/cka-lab-demo/07-topology.html</loc>
          <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://eolagues.github.io/cka-lab-demo/08-questions/</loc>
+         <loc>https://eolagues.github.io/cka-lab-demo/08-health.html</loc>
          <lastmod>2026-12-30</lastmod>
     </url>
     <url>
-         <loc>https://eolagues.github.io/cka-lab-demo/09-topology/</loc>
-         <lastmod>2026-12-30</lastmod>
-    </url>
-    <url>
-         <loc>https://eolagues.github.io/cka-lab-demo/10-troubleshooting/</loc>
+         <loc>https://eolagues.github.io/cka-lab-demo/09-troubleshooting.html</loc>
          <lastmod>2026-12-30</lastmod>
     </url>
 </urlset>
