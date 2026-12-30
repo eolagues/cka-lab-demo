@@ -9,16 +9,24 @@ This demo has **5 questions**, and each one runs on its own Kubernetes cluster. 
 ## Quick start
 
 1. Start the dCloud session and connect with **Cisco Secure Client**. See [Access the lab](01-access.md).
-2. Open the simulator:
+2. Open the simulator with **one** of these addresses. Both open the same lab.
+
+    HTTPS (the browser shows a certificate warning the first time):
 
     ```text
     https://198.18.130.10
     ```
 
+    HTTP (no warning):
+
+    ```text
+    http://198.18.130.10
+    ```
+
 3. Press ▶ next to the clock and solve the questions.
 4. Click **Answer sheet**, at the top of the simulator, to check your work.
 
-> **Note:** this address only works while the dCloud session is running **and** the VPN is connected.
+> **Note:** these addresses only work while the dCloud session is running **and** the VPN is connected.
 
 ## What is in this guide
 

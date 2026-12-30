@@ -41,17 +41,25 @@ In the session view, open the panel on the left and expand **Cisco Secure Client
 
 ## Step 4 - Open the lab
 
-Copy this address and paste it in the browser:
+Copy **one** of these addresses and paste it in the browser. Both open the same lab.
+
+**HTTPS** (the browser shows a certificate warning the first time, see Step 5):
 
 ```text
 https://198.18.130.10
 ```
 
-This opens the simulator. It is the only address you need: everything else opens with the buttons and links inside the lab.
+**HTTP** (no warning):
+
+```text
+http://198.18.130.10
+```
+
+This opens the simulator. You do not need any other address: everything else opens with the buttons and links inside the lab.
 
 ## Step 5 - Accept the certificate (only when you connect with HTTPS)
 
-This step is only needed when the address starts with `https://`. The first time, the browser says that the connection is not private. This is expected: the lab uses a self-signed certificate because the address is internal.
+This step is only needed when the address starts with `https://`. If you use `http://`, skip it. The first time, the browser says that the connection is not private. This is expected: the lab uses a self-signed certificate because the address is internal.
 
 Click **Advanced**, and then **Proceed to 198.18.130.10**.
 
