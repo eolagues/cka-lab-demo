@@ -564,6 +564,34 @@
     </span>
   </a>
   
+    <nav class="md-nav" aria-label="Step 4 - Open the lab">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#option-a-copy-the-address" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Option A - Copy the address
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#option-b-open-it-from-dcloud" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Option B - Open it from dCloud
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
 </li>
       
         <li class="md-nav__item">
@@ -953,14 +981,26 @@
 <li>Wait until it says <strong>Connected</strong>.</li>
 </ol>
 <h2 id="step-4-open-the-lab">Step 4 - Open the lab<a class="headerlink" href="#step-4-open-the-lab" title="Permanent link">¶</a></h2>
-<p>Copy <strong>one</strong> of these addresses and paste it in the browser. Both open the same lab.</p>
-<p><strong>HTTPS</strong> (the browser shows a certificate warning the first time, see Step 5):</p>
-<div class="highlight"><pre><span></span><code>https://198.18.130.10
-</code></pre></div>
+<p>With the VPN connected, there are two ways to open the lab. Both take you to the same simulator.</p>
+<h3 id="option-a-copy-the-address">Option A - Copy the address<a class="headerlink" href="#option-a-copy-the-address" title="Permanent link">¶</a></h3>
+<p>Copy <strong>one</strong> of these addresses and paste it in the browser.</p>
 <p><strong>HTTP</strong> (no warning):</p>
 <div class="highlight"><pre><span></span><code>http://198.18.130.10
 </code></pre></div>
-<p>This opens the simulator. You do not need any other address: everything else opens with the buttons and links inside the lab.</p>
+<p><strong>HTTPS</strong> (the browser shows a certificate warning the first time, see Step 5):</p>
+<div class="highlight"><pre><span></span><code>https://198.18.130.10
+</code></pre></div>
+<h3 id="option-b-open-it-from-dcloud">Option B - Open it from dCloud<a class="headerlink" href="#option-b-open-it-from-dcloud" title="Permanent link">¶</a></h3>
+<ol>
+<li>In the diagram of the session, click <strong>Lab Access Web</strong>. A panel opens on the left.</li>
+<li>In that panel, click <strong>Remote Access</strong> to expand it.</li>
+<li>Click <strong>Internal URL 1</strong> (HTTP) or <strong>Internal URL 2</strong> (HTTPS).</li>
+</ol>
+<p><a class="glightbox" data-type="image" data-width="auto" data-height="auto" href="images/dcloud-urls.png" data-desc-position="bottom"><img src="images/dcloud-urls.png" alt="Lab Access Web, Remote Access and the two URLs" width="700"></a></p>
+<blockquote>
+<p><strong>Note:</strong> these links also need the VPN. If the page does not open, go back to Step 3.</p>
+</blockquote>
+<p>You do not need any other address: everything else opens with the buttons and links inside the lab.</p>
 <h2 id="step-5-accept-the-certificate-only-when-you-connect-with-https">Step 5 - Accept the certificate (only when you connect with HTTPS)<a class="headerlink" href="#step-5-accept-the-certificate-only-when-you-connect-with-https" title="Permanent link">¶</a></h2>
 <p>This step is only needed when the address starts with <code>https://</code>. If you use <code>http://</code>, skip it. The first time, the browser says that the connection is not private. This is expected: the lab uses a self-signed certificate because the address is internal.</p>
 <p>Click <strong>Advanced</strong>, and then <strong>Proceed to 198.18.130.10</strong>.</p>
