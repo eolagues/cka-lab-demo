@@ -16,3 +16,12 @@
 ## Is my work saved?
 
 Your work stays while the dCloud session is active. When the session ends, everything goes back to the version saved by the owner of the lab.
+
+## Need help?
+
+If you have any question or a problem that is not in this guide, contact us by **Webex** or **email**:
+
+| Name | Webex / Email |
+|---|---|
+| Eduardo Olague | [eolagues@cisco.com](mailto:eolagues@cisco.com) |
+| Cinthya Lima | [cilima@cisco.com](mailto:cilima@cisco.com) |
